@@ -1,0 +1,12 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 18 Oct 2025 20:53:38 at https://zikarallah.vercel.app/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://zikarallah.vercel.app/ -O1 "C:\My Web Sites\zikir" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+20:53:47	Error: 	"Not Found" (404) at link https://zikarallah.vercel.app/%22data:image/svg+xml,%3Csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20xmlns='http:/www.w3.org/2000/svg'%3E%3Cg%20fill='%23ffffff'%20fill-opacity='0.1'%3E%3Ccircle%20cx='10'%20cy='10'%20r='1'/%3E%3C/g%3E%3C/svg%3E%22 (from https://zikarallah.vercel.app/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 9 seconds : 18 links scanned, 16 files written (1127265 bytes overall) [422073 bytes received at 46897 bytes/sec], 1020074 bytes transferred using HTTP compression in 11 files, ratio 28%
+(1 errors, 0 warnings, 0 messages)
